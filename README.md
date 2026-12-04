@@ -39,6 +39,7 @@ This is where WordPress Playground powers applications that were not possible or
 - [Blueprint Builder](https://playground.wordpress.net/builder/builder.html) - A codepen-like environment for building blueprints with autocomplete.
 - [Blueprints Gallery](https://github.com/WordPress/blueprints/blob/trunk/GALLERY.md) - A directory of blueprints that demonstrate different ways to use them.
 - [Step Library](https://akirk.github.io/playground-step-library/) - Easily build blueprints by joining more complex steps together.
+- [Visual Blueprint Builder](https://github.com/lubusIN/visual-blueprint-builder) - A block-based visual editor for building blueprints.
 
 ## Tools
 

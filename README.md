@@ -28,6 +28,7 @@ Explore applications built with WordPress Playground and tools for building your
 - [Time Traveling](https://playground.wordpress.net/demos/time-traveling.html) - Record changes to a site, then choose which ones to replay.
 - [Translate Live](https://translate.wordpress.org/projects/wp-plugins/friends/dev/de/default/playground/) - Translate plugins and themes in context. This example opens the German translation of [Friends](https://wordpress.org/plugins/friends/).
 - [WordPress Block Development Examples](https://wordpress.github.io/block-development-examples) - Learn block development through code examples and live demos.
+- [WordPress Museum](https://janjakes.github.io/wordpress-museum/) - Tour WordPress release history in a 3D museum and try older versions in Playground.
 - [WP-CLI in the browser](https://playground.wordpress.net/demos/wp-cli.html) - Run WP-CLI commands and see the results in Playground.
 
 ## Building Blueprints

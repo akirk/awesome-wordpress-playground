@@ -19,6 +19,7 @@ Explore applications built with WordPress Playground and tools for building your
 - [WordPress.org/Playground](https://wordpress.org/playground/) - WordPress Playground explained on WordPress.org.
 - [Playground Team Blog](https://make.wordpress.org/playground/) - Follow new features, releases, and calls for testing.
 - [WordPress Playground on GitHub](https://github.com/WordPress/wordpress-playground) - The source code for the playground.
+- [WordPress Blueprints on GitHub](https://github.com/WordPress/blueprints) - Explore the source files behind the Blueprints Gallery and contribute your own Blueprints.
 - [Playground Tools on GitHub](https://github.com/WordPress/playground-tools) - Tools and applications built using WordPress Playground.
 
 ## Applications
